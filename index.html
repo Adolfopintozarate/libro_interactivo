@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bitácora de Viaje</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="frame">
+    <div class="scene">
+      <img id="bg" src="img/airport.png" alt="Escena" />
+      <div class="fx scanline"></div>
+    </div>
+
+    <section class="card">
+      <header class="bar">
+        <h1 id="chapterTitle">Bitácora de Viaje</h1>
+        <span class="badge">Aventura</span>
+      </header>
+      <p id="story" class="story"></p>
+      <div id="choices" class="choices"></div>
+    </section>
+  </main>
+
+  <!-- Micro-eventos -->
+  <div id="stamp" class="stamp hidden">✈️ PASAPORTE</div>
+  <div id="marker" class="marker hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
